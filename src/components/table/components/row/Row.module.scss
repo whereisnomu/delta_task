@@ -1,0 +1,47 @@
+.cell {
+  padding: 10px;
+  background-color: #efefef;
+
+  &_content {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  &__lineChart {
+    background-color: transparent;
+  }
+
+  &__offset {
+    padding-left: 20px;
+  }
+
+  &__dayLast {
+    background-color: #c3e4ef;
+  }
+
+  &__positive {
+    background-color: #cbf5cb;
+  }
+
+  &__negative {
+    background-color: #ffd1d1;
+  }
+}
+
+.value {
+  width: 100%;
+  text-align: right;
+
+  &__positive {
+    color: green;
+  }
+
+  &__negative {
+    color: red;
+  }
+
+  &_percent {
+    white-space: nowrap;
+  }
+}
